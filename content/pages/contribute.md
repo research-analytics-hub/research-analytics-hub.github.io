@@ -4,9 +4,11 @@ description: "How to list your code or data on REACH code and data, using nothin
 eyebrow: "Contribute"
 ---
 
-If you've published code, data or a guide that would save another research analytics
+If you've published code, data or a guide that would save another 
 team some time, we'd like to list it. You keep it where it is; this site links to it
-and shows a short summary. Adding a listing takes about fifteen minutes.
+and shows a short summary. Adding a listing takes about fifteen minutes. You can also list
+content you would like to share from other organizations. Note that all content must be publicly available
+as open access and include the appropriate copyright license. 
 
 ## Before you start
 
@@ -21,16 +23,16 @@ common for code and CC BY 4.0 for data.
 Please don't list anything that contains identifiable information about people or
 data your institution restricts. Public data and synthetic data are both fine.
 
-## Prefer a form?
+## Complete Submission Form
 
-If you'd rather not edit a file, fill in a
+Complete the 
 [resource request](https://github.com/research-analytics-hub/research-analytics-hub.github.io/issues/new?template=resource-request.yml)
-on GitHub instead. A REACH reviewer follows up on the request if anything is unclear,
+on GitHub. A REACH reviewer follows up on the request if anything is unclear,
 and once they approve it, your listing is generated from your answers and sent for a
 final review. You'll need a free
-[GitHub account](https://github.com/signup) for either route.
+[GitHub account](https://github.com/signup).
 
-## Add a listing yourself
+## Add a listing yourself (for those more familar with GitHub)
 
 1. Open the
    [resource template](https://github.com/research-analytics-hub/research-analytics-hub.github.io/blob/main/content/resources/_template.md)
