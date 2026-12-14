@@ -26,6 +26,9 @@ site:
     secondary_action:
       label: "Add your project"
       url: "/contribute/"
+    secondary_action:
+      label: "Contact REACH"
+      url: "<a href="mailto:reachnetwork@uky.edu">Send email</a>
 
   # The body of the project index page
   resource_listing:
