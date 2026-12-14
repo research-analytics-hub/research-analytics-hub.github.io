@@ -15,10 +15,10 @@ site:
   # The navy band at the top of the home page.
   hero:
     eyebrow: Research Evaluation & Analytics Capacity Hub
-    title: Shared code and data for research analytics
+    title: Shared resources, code, and guides for research intelligence & analytics
     lead: >-
-      Analysts at different institutions keep solving the same problems. 
-      This is where members of the REACH community publish the code and data behind 
+      Members of our network at different institutions keep solving the same problems or find relevant resources for our broader community. 
+      This is where members of the REACH community publish those resources, code and data behind 
       their work so the next person can start from it.
     primary_action:
       label: "Browse resources"
@@ -53,7 +53,7 @@ site:
     about: >-
       REACH, the Research Evaluation & Analytics Capacity Hub, is a global forum 
       for research analytics, data-informed decision-making and responsible 
-      research assessment.
+      research assessment. 
     columns:
       - title: "This site"
         links:
@@ -73,7 +73,7 @@ site:
       REACH is supported by the U.S. National Science Foundation 
       [(Grant No 2444978)](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2444978)
       and hosted by Institutional Research, Analytics and Decision Support at the 
-      University of Kentucky. Code and data listed here belong to their authors 
+      University of Kentucky. Resources, code, and data listed here belong to their authors 
       and carry their own licenses.  The material, content, and opinions contained 
       on this site and in the listed resources are those of their authors and do not
-      reflect an official position of the NSF.
+      reflect an official position of the NSF or the University of Kentucky.
