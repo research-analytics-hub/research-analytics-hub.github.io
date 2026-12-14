@@ -28,7 +28,7 @@ site:
       url: "/contribute/"
     secondary_action:
       label: "Contact REACH"
-      url: "/(mailto:reachnetwork@uky.edu?subject=GitHub%20Inquiry)
+      url: "/(mailto:reachnetwork@uky.edu)
 
   # The body of the project index page
   resource_listing:
